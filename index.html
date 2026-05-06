@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ReNew — Freedom & Recovery</title>
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#7C3AED">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="ReNew">
+  <link rel="apple-touch-icon" href="icon.svg">
+
+  <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- HEADER -->
+  <header class="app-header">
+    <h1>🔥 ReNew</h1>
+    <div class="header-actions">
+      <button class="icon-btn" onclick="Router.go('settings')" title="Settings">⚙️</button>
+      <button class="icon-btn" onclick="Router.go('emergency')" title="Emergency SOS" style="color:var(--danger)">🆘</button>
+    </div>
+  </header>
+
+  <!-- PAGES -->
+
+  <!-- HOME -->
+  <section id="page-home" class="page active">
+    <div style="display:flex;align-items:center;justify-content:center;height:200px;color:var(--text-muted)">Loading...</div>
+  </section>
+
+  <!-- EMERGENCY -->
+  <section id="page-emergency" class="page">
+    <div style="display:flex;align-items:center;justify-content:center;height:200px;color:var(--text-muted)">Loading...</div>
+  </section>
+
+  <!-- TASKS -->
+  <section id="page-tasks" class="page">
+    <div style="display:flex;align-items:center;justify-content:center;height:200px;color:var(--text-muted)">Loading...</div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="page-journal" class="page">
+    <div style="display:flex;align-items:center;justify-content:center;height:200px;color:var(--text-muted)">Loading...</div>
+  </section>
+
+  <!-- PROGRESS -->
+  <section id="page-progress" class="page">
+    <div style="display:flex;align-items:center;justify-content:center;height:200px;color:var(--text-muted)">Loading...</div>
+  </section>
+
+  <!-- LEARN -->
+  <section id="page-learn" class="page">
+    <div style="display:flex;align-items:center;justify-content:center;height:200px;color:var(--text-muted)">Loading...</div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section id="page-settings" class="page">
+    <div style="display:flex;align-items:center;justify-content:center;height:200px;color:var(--text-muted)">Loading...</div>
+  </section>
+
+  <!-- BOTTOM NAV -->
+  <nav class="bottom-nav">
+    <button class="nav-item active" data-page="home">
+      <span class="nav-icon">🏠</span>
+      <span class="nav-label">Home</span>
+    </button>
+    <button class="nav-item" data-page="emergency">
+      <span class="nav-icon">🆘</span>
+      <span class="nav-label">SOS</span>
+    </button>
+    <button class="nav-item" data-page="tasks">
+      <span class="nav-icon">✅</span>
+      <span class="nav-label">Habits</span>
+    </button>
+    <button class="nav-item" data-page="journal">
+      <span class="nav-icon">📔</span>
+      <span class="nav-label">Journal</span>
+    </button>
+    <button class="nav-item" data-page="progress">
+      <span class="nav-icon">📊</span>
+      <span class="nav-label">Progress</span>
+    </button>
+    <button class="nav-item" data-page="learn">
+      <span class="nav-icon">📚</span>
+      <span class="nav-label">Learn</span>
+    </button>
+  </nav>
+
+</div>
+
+<!-- TOAST CONTAINER -->
+<div id="toast-container" class="toast-container"></div>
+
+<!-- SCRIPTS -->
+<script src="quotes.js?v=3"></script>
+<script src="app.js?v=3"></script>
+
+</body>
+</html>

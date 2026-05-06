@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#7C3AED"/>
+      <stop offset="100%" style="stop-color:#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="flame" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FCD34D"/>
+      <stop offset="50%" style="stop-color:#F97316"/>
+      <stop offset="100%" style="stop-color:#EF4444"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="256" cy="256" r="256" fill="url(#bg)"/>
+  <!-- Shield shape -->
+  <path d="M256 80 L380 130 L380 270 Q380 360 256 430 Q132 360 132 270 L132 130 Z" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="4"/>
+  <!-- Flame inside shield -->
+  <path d="M256 170 Q270 200 280 220 Q295 245 285 275 Q275 300 256 310 Q237 300 227 275 Q217 245 232 220 Q242 200 256 170 Z" fill="url(#flame)"/>
+  <!-- Inner flame highlight -->
+  <path d="M256 205 Q263 220 268 235 Q274 255 265 270 Q260 278 256 282 Q252 278 247 270 Q238 255 244 235 Q249 220 256 205 Z" fill="rgba(255,255,255,0.5)"/>
+  <!-- Star dots around -->
+  <circle cx="180" cy="160" r="6" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="332" cy="160" r="6" fill="rgba(255,255,255,0.6)"/>
+  <circle cx="155" cy="250" r="4" fill="rgba(255,255,255,0.4)"/>
+  <circle cx="357" cy="250" r="4" fill="rgba(255,255,255,0.4)"/>
+</svg>

@@ -1,0 +1,34 @@
+{
+  "name": "ReNew - Freedom & Recovery",
+  "short_name": "ReNew",
+  "description": "Your daily companion for addiction recovery and building a new life",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#0D0D1A",
+  "theme_color": "#7C3AED",
+  "orientation": "portrait-primary",
+  "categories": ["health", "lifestyle", "wellness"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Emergency SOS",
+      "short_name": "SOS",
+      "description": "Open emergency urge tools",
+      "url": "/index.html#emergency"
+    },
+    {
+      "name": "Log Journal",
+      "short_name": "Journal",
+      "description": "Write today's journal entry",
+      "url": "/index.html#journal"
+    }
+  ]
+}
